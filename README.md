@@ -1,61 +1,61 @@
 # ⚔️ BATTLE ARENA — 1v1 Duel Platform
 
-Real-time multiplayer o'yin platformasi. Matematik jang va Tez bosish o'yinlari.
+A real-time multiplayer gaming platform featuring math battles and speed-clicking challenges.
 
-## Xususiyatlar
+## Features
 
-- 🧮 **Matematik Jang** — 60 soniya ichida eng ko'p matematik masala yeching
-- 🎯 **Tez Bosish** — 60 soniya ichida ekrandagi maqsadlarga eng tez bosing
-- ⚔️ **Duel tizimi** — Online o'yinchilarga duel yuborish/qabul qilish
-- 🏆 **Reyting jadvali** — G'alaba statistikasi
-- 🔢 **3-2-1 Countdown** — Ikkala o'yinchi tayyor bo'lgandan keyin kauntdaun
-- 👥 **Xona kodi** — Do'stingiz bilan xona kodi orqali o'ynash
+- 🧮 **Math Battle** — Solve as many math problems as possible within 60 seconds.
+- 🎯 **Speed Clicking** — Click on on-screen targets as quickly as possible within 60 seconds.
+- ⚔️ **Duel System** — Send and accept duel invitations from online players.
+- 🏆 **Leaderboard** — Track win statistics.
+- 🔢 **3-2-1 Countdown** — Start the countdown once both players are ready.
+- 👥 **Room Codes** — Play with a friend using a shared room code.
 
-## O'rnatish
+## Installation
 
 ```bash
-# 1. Dependencies o'rnatish
+# 1. Install dependencies
 npm install
 
-# 2. Serverni ishga tushurish
+# 2. Start the server
 npm start
 
-# 3. Brauzerda ochish
+# 3. Open in your browser
 # http://localhost:3000
 ```
 
-## Qanday o'ynash
+## How to Play
 
-1. **Ism va Familiya** kiriting → "KIRISH" bosing
-2. **Lobby**da o'yin turini tanlang (Matematik yoki Tez Bosish)
-3. **Xona yarating** yoki **xona kodini** kiriting
-4. Ikki o'yinchi ham **"TAYYOR MAN"** bosgach → 3-2-1 GO!
-5. 60 soniya ichida ko'proq ball to'plang
-6. Natijada kim yutganini ko'ring
+1. Enter your **first and last name**, then click **KIRISH** (Log In).
+2. Choose a game mode in the **lobby** (Math Battle or Speed Clicking).
+3. **Create a room** or **enter a room code**.
+4. Once both players click **TAYYOR MAN** (I'm Ready), the countdown begins: 3-2-1 GO!
+5. Score as many points as possible within 60 seconds.
+6. View the results to see who won.
 
-## Fayl strukturasi
+## Project Structure
 
-```
+```text
 battle-arena/
 ├── server.js          ← Node.js + Express + WebSocket server
 ├── package.json       ← Dependencies
-├── README.md          ← Bu fayl
+├── README.md          ← This file
 └── public/
     ├── index.html     ← Frontend UI
     └── game.js        ← Frontend game logic
 ```
 
-## Texnologiyalar
+## Technology Stack
 
-- **Backend**: Node.js, Express, ws (WebSocket)
-- **Frontend**: Vanilla HTML/CSS/JavaScript
-- **Real-time**: WebSocket (ws library)
+- **Backend:** Node.js, Express, ws (WebSocket)
+- **Frontend:** Vanilla HTML, CSS, and JavaScript
+- **Real-time Communication:** WebSocket (ws library)
 
-## Visual Studio Code bilan ishlatish
+## Running with Visual Studio Code
 
-1. Papkani VS Code da oching
-2. Terminal oching (`Ctrl + ` `)
-3. `npm install` yozing
-4. `npm start` yozing
-5. `http://localhost:3000` ni brauzerda oching
-6. Ikkita brauzer tab ochib test qiling!
+1. Open the project folder in VS Code.
+2. Open the integrated terminal (Ctrl + backtick).
+3. Run `npm install`.
+4. Run `npm start`.
+5. Open [http://localhost:3000](http://localhost:3000) in your browser.
+6. Open two browser tabs to test multiplayer gameplay.
