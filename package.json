@@ -1,12 +1,19 @@
 {
   "name": "battle-arena",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Real-time Uzbek-language multiplayer math and reaction-speed games.",
+  "main": "server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node server.js",
+    "test": "node --check server.js && node --check public/game.js"
   },
-  "keywords": [],
+  "keywords": [
+    "education",
+    "math",
+    "multiplayer",
+    "websocket",
+    "uzbek"
+  ],
   "author": "",
   "license": "ISC",
   "dependencies": {
